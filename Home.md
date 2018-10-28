@@ -1,1 +1,6 @@
-Welcome to the Ggg.TypeScript wiki!
+***
+### Update
+```
+npm install -g typescript@latest
+```
+***
