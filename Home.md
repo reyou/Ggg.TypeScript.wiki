@@ -13,6 +13,7 @@ CTRL + P -> Search Files
 ```
 ***
 ### Smart code stepping
+This will make async/await debugging easier.
 
 https://code.visualstudio.com/updates/vApril#_smart-code-stepping
 
