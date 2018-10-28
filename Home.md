@@ -19,15 +19,14 @@ https://code.visualstudio.com/updates/vApril#_smart-code-stepping
 
 ### launch.json
 ```
- {
+{
       "type": "node",
       "request": "launch",
-      "name": "Launch current file w/ ts-node",
-      "protocol": "inspector",
-      "args": ["${relativeFile}"],
-      "cwd": "${workspaceRoot}",
+      "name": "Mocha Current File",
+      "program": "${workspaceFolder}/node_modules/mocha/bin/_mocha",
+      "args": ["-u", "tdd", "--timeout", "999999", "--colors", "${file}"],
       "smartStep": true,
-      "runtimeArgs": ["-r", "ts-node/register"],
+      "skipFiles": ["<node_internals>/**"],
       "internalConsoleOptions": "openOnSessionStart"
     }
 ```
