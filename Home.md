@@ -12,3 +12,22 @@ npm install -g typescript@latest
 CTRL + P -> Search Files
 ```
 ***
+### Smart code stepping
+
+https://code.visualstudio.com/updates/vApril#_smart-code-stepping
+
+### launch.json
+```
+ {
+      "type": "node",
+      "request": "launch",
+      "name": "Launch current file w/ ts-node",
+      "protocol": "inspector",
+      "args": ["${relativeFile}"],
+      "cwd": "${workspaceRoot}",
+      "smartStep": true,
+      "runtimeArgs": ["-r", "ts-node/register"],
+      "internalConsoleOptions": "openOnSessionStart"
+    }
+```
+***
