@@ -1,7 +1,7 @@
 ***
 ### npm i
 ```
-$ npm install -g typescript
+$ npm install --save-dev typescript
 $ npm install chai mocha ts-node @types/chai @types/mocha --save-dev
 ```
 ***
