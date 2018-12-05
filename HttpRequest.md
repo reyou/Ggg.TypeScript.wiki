@@ -1,5 +1,8 @@
-Source:
+### Source
 https://github.com/request/request-promise-native  
 
-Docs:
+### Docs
 https://www.npmjs.com/package/request-promise  
+
+### TypeScript
+https://www.npmjs.com/package/@types/request-promise
