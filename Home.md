@@ -1,13 +1,11 @@
 ***
 ### Update
 ```
-npm i -g npm
-```
-```
-npm install -g typescript@latest
+$ npm i -g npm
+$npm install -g typescript@latest
 ```
 ***
-### Shortcuts
+### VS Code Shortcuts
 ```
 CTRL + P -> Search Files
 ```
@@ -20,14 +18,23 @@ https://code.visualstudio.com/updates/vApril#_smart-code-stepping
 ### launch.json
 ```
 {
-      "type": "node",
-      "request": "launch",
-      "name": "Mocha Current File",
-      "program": "${workspaceFolder}/node_modules/mocha/bin/_mocha",
-      "args": ["-u", "tdd", "--timeout", "999999", "--colors", "${file}"],
-      "smartStep": true,
-      "skipFiles": ["<node_internals>/**"],
-      "internalConsoleOptions": "openOnSessionStart"
-    }
+  "type": "node",
+  "request": "launch",
+  "name": "Mocha Current File",
+  "program": "${workspaceFolder}/node_modules/mocha/bin/_mocha",
+  "args": [
+    "-u",
+    "tdd",
+    "--timeout",
+    "999999",
+    "--colors",
+    "${file}"
+  ],
+  "smartStep": true,
+  "skipFiles": [
+    "<node_internals>/**"
+  ],
+  "internalConsoleOptions": "openOnSessionStart"
+}
 ```
 ***
