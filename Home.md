@@ -11,9 +11,10 @@ CTRL + P -> Search Files
 ```
 ***
 ### Smart code stepping
-This makes async/await debugging easier.
+* https://code.visualstudio.com/docs/editor/debugging
+* https://code.visualstudio.com/updates/vApril#_smart-code-stepping
 
-https://code.visualstudio.com/updates/vApril#_smart-code-stepping
+This makes async/await debugging easier.
 
 ### launch.json
 ```
