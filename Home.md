@@ -1,4 +1,4 @@
-### Sample RxJS Typescript Project with F5 Debugging
+### Sample RxJS TypeScript Project with F5 Debugging
 * Title:	Ggg.Angular/apps/apps-docs/www.learnrxjs.io/operators/combination/forkjoin.html/intro2-OBSERVABLES-COMPLETING-AFTER-DIFFERENT-DURATIONS at master · reyou/Ggg.Angular
   * Url:	https://github.com/reyou/Ggg.Angular/tree/master/apps/apps-docs/www.learnrxjs.io/operators/combination/forkjoin.html/intro2-OBSERVABLES-COMPLETING-AFTER-DIFFERENT-DURATIONS
 
