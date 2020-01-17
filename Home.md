@@ -1,3 +1,14 @@
+### TSServer is using 100% CPU 
+* Title:	TSServer is using 100% CPU on VS Code 1.33 · Issue #71886 · microsoft/vscode
+  * Url:	https://github.com/microsoft/vscode/issues/71886
+
+Try deleting ATA cache folder (below) and see if that fixes the problem.
+```
+C:\Users\(your username)\AppData\Local\Microsoft\TypeScript\
+/home/(your username)/.cache/typescript/
+```
+
+
 ### Sample RxJS TypeScript Project with F5 Debugging
 * Title:	Ggg.Angular/apps/apps-docs/www.learnrxjs.io/operators/combination/forkjoin.html/intro2-OBSERVABLES-COMPLETING-AFTER-DIFFERENT-DURATIONS at master · reyou/Ggg.Angular
   * Url:	https://github.com/reyou/Ggg.Angular/tree/master/apps/apps-docs/www.learnrxjs.io/operators/combination/forkjoin.html/intro2-OBSERVABLES-COMPLETING-AFTER-DIFFERENT-DURATIONS
